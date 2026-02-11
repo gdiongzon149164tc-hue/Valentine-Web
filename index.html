@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memie Genencia</title>
+     <style>
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    </style>
+</head>
+<body>
+    <script src="body.js"></script>
+        <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">GWEN DIONGZON</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#about">MESSAGE</a></li>
+                <li><a href="#gallery">PHOTOS</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="header">
+            <h1></h1>
+            <h1>   </h1>
+            <h1>   </h1>
+            <h2 style="width: 100;color: #b11670;" class="name">HAPPY VALENTINE'S DAY</h2>
+            <h2 class="name">MY DEAR PALANGGA</h2>
+        </div>
+        
+        <!-- PHOTO CONTAINER - I-SUBSTITUTE NI SA IMONG PICTURE -->
+        <div class="photo-container">
+            <div class="photo-placeholder">
+                <i class="fas fa-heart"></i>
+                <img src="atay.png" width="250" height="250">
+            </div>
+        </div>      
+        <!-- Message -->
+         <section id="home">
+        <div class="message">
+            <h2>For My Palangga,</h2>
+            <p>💐On this special day dedicated to love, I want you to know how much you mean to me. Each flower in this bouquet represents a different aspect of my feelings for you.</p>
+            <p>The <strong style="color:#ff0066">Rose</strong> is for my passionate love, the <strong style="color:#ff3399">Tulip</strong> for my perfect happiness with you, the <strong style="color:#ffffff">Lily</strong> for purity of my devotion, the <strong style="color:#FFD700">Sunflower</strong> for my adoration, and the <strong style="color:#ffffff">Daisy</strong> for my loyal love.</p>
+            <p>You are the most beautiful flower in the garden of my life, and I am forever grateful for your love, kindness, and the joy you bring to my world.</p>
+            <p class="signature">TO: Memie Genencia<br>FROM: Gwen Diongzon</p>
+             
+        </div>
+           <!-- Floating hearts -->
+    <div class="hearts-container" id="hearts-container"></div>
+    <div class="stars" id="stars"></div>
+    </section>
+    <section id="about">
+  <h2>MESSAGE</h2>
+  
+  <p>💗 To Ms. Memie Genencia,  Iwasn’t looking for anything at all when I met you. Actually, I wasn’t planning on falling for anyone so soon. But then I met you and that was it. I guess things just happened. I found you and I found myself slowly wanting to spend time with you. It was simple, it was easy. And I think that’s how the best relationships begin. You’re not looking for anything and then suddenly you realize you have something.
+</p>
+  
+  
+  <p><em>LOVEE YOU SOMUCHH PALANGA</em><br>
+  <small>February 14, 2026</small></p>
+</section>
+
+ <!-- Photos Section -->
+    <section id="gallery">
+        <h2>PHOTOS</h2>
+        
+        <p class="photo-intro">
+            Memie Genencia
+        </p>
+    
+    <!-- Square Photo Grid -->
+    <div class="photo-grid">
+        
+        <!-- Photo 1 -->
+        <div class="photo-item">
+    <img src="basta.webp" alt="Our First Date" class="photo-image" width="300">
+    <div class="photo-flower">🌹</div>
+</div>
+        
+        <!-- Photo 2 -->
+        <div class="photo-item">
+            <img src="lala.png" alt="Beach Sunset" class="photo-image">
+            <div class="photo-flower">🌷</div>
+            <div class="photo-caption">
+            </div>
+        </div>
+        
+        <!-- Photo 3 -->
+        <div class="photo-item">
+            <img src="Ga.png" alt="Anniversary" class="photo-image">
+            <div class="photo-flower">🌸</div>
+            <div class="photo-caption">
+        </div>
+            
+        </div>
+    </section>
+<!-- Add to your navigation (if you have one) -->
+<!-- If you don't have navigation, add this at the top of your page: -->
+<div style="position: fixed; top: 20px; right: 20px;">
+  <a href="#home" style="margin-right: 15px;">Letter</a>
+  <a href="#about">About</a>
+</div>
+
+    </div>    
+    <script>
+        // Create animated stars
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 150; i++) {
+            const star = document.createElement('div');
+            star.classList.add('star');
+            star.style.width = Math.random() * 3 + 1 + 'px';
+            star.style.height = star.style.width;
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            starsContainer.appendChild(star);
+        }
+        
+        // Create floating hearts
+        const heartsContainer = document.getElementById('hearts-container');
+        const heartIcons = ['❤️', '💖', '💕', '💗', '💓', '💞', '💝'];
+        
+        for (let i = 0; i < 25; i++) {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = heartIcons[Math.floor(Math.random() * heartIcons.length)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 8 + 's';
+            heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+            heartsContainer.appendChild(heart);
+        }
+        
+        // Add interactive effect when clicking on photo container
+        const photoContainer = document.querySelector('.photo-container');
+        photoContainer.addEventListener('click', function() {
+            this.style.animation = 'photoBotngig 0.5s ease';
+            setTimeout(() => {
+                this.style.animation = 'photoBotngig 3s infinite alternate ease-in-out';
+            }, 500);
+            
+            // Create heart burst
+            for (let i = 0; i < 8; i++) {
+                const miniHeart = document.createElement('div');
+                miniHeart.classList.add('heart');
+                miniHeart.innerHTML = '💖';
+                miniHeart.style.position = 'fixed';
+                const rect = photoContainer.getBoundingClientRect();
+                miniHeart.style.left = (rect.left + rect.width/2) + 'px';
+                miniHeart.style.top = (rect.top + rect.height/2) + 'px';
+                miniHeart.style.fontSize = '20px';
+                miniHeart.style.zIndex = '100';
+                miniHeart.style.animation = 'floatUp 2s linear forwards';
+                document.body.appendChild(miniHeart);
+                
+                setTimeout(() => {
+                    miniHeart.remove();
+                }, 2000);
+            }
+        });
+        
+        // Hover effects
+        photoContainer.addEventListener('mouseover', function() {
+            this.style.transform = 'scale(1.05)';
+        });
+        
+        photoContainer.addEventListener('mouseout', function() {
+            this.style.transform = '';
+        });
+        
+        // Add greeting animation
+        document.querySelector('.greeting').addEventListener('mouseover', function() {
+            this.style.animation = 'botngig 0.8s infinite alternate ease-in-out';
+        });
+        
+        document.querySelector('.greeting').addEventListener('mouseout', function() {
+            this.style.animation = 'botngig 2s infinite alternate ease-in-out';
+        });
+    </script>
+
+      <!-- LOAD YOUR JAVASCRIPT FILE -->
+    <script src="front.js" defer></script>
+</body>
+</html>

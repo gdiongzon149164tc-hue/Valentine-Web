@@ -1,0 +1,2053 @@
+body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        /* Navigation Styles */
+
+            
+        body {
+            background-color: #c74b4b;
+            color: #0f010a;
+        }
+        
+        /* Navigation Styles */
+        nav {
+            background-color: #cf5b9f;
+            padding: 1rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(165, 83, 83, 0.1);
+        }
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-menu a:hover {
+            background-color: #3498db;
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 100px 20px 50px;
+            min-height: 100vh;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .active {
+            background-color: #3498db;
+        }
+        
+        h1 {
+            margin-bottom: 2rem;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .nav-menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+            
+            section {
+                padding: 120px 20px 50px;
+            }
+        }
+   
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #000;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Animated stars background */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+        }
+
+        .star {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            animation: twinkle 3s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        /* Main container */
+        .container {
+            max-width: 1200px;
+            padding: 20px;
+            text-align: center;
+            z-index: 10;
+        }
+
+        /* Header with greeting */
+        .header {
+            margin-bottom: 40px;
+            animation: fadeIn 2s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .greeting {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, #ff0080, #ff8c00, #ff0080);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+            font-family: 'Brush Script MT', cursive;
+            letter-spacing: 1px;
+            animation: botngig 2s infinite alternate ease-in-out;
+        }
+
+        /* BOTNGIG ANIMATION */
+        @keyframes botngig {
+            0%, 100% { 
+                transform: scale(1) rotate(-1deg); 
+                text-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+            }
+            25% { 
+                transform: scale(1.03) rotate(1deg); 
+                text-shadow: 0 0 25px rgba(255, 140, 0, 0.7);
+            }
+            50% { 
+                transform: scale(1.05) rotate(-0.5deg); 
+                text-shadow: 0 0 30px rgba(255, 0, 128, 0.9);
+            }
+            75% { 
+                transform: scale(1.03) rotate(0.5deg); 
+                text-shadow: 0 0 25px rgba(255, 140, 0, 0.7);
+            }
+        }
+
+        .name {
+            font-size: 2.8rem;
+            color: #ff4d94;
+            margin-bottom: 20px;
+            text-shadow: 0 0 15px rgba(255, 77, 148, 0.7);
+            font-family: 'Lucida Handwriting', cursive;
+            animation: nameGlow 2s infinite alternate;
+        }
+
+        @keyframes nameGlow {
+            0% { text-shadow: 0 0 15px rgba(255, 77, 148, 0.7); }
+            100% { text-shadow: 0 0 25px rgba(255, 77, 148, 1), 0 0 35px rgba(255, 77, 148, 0.8); }
+        }
+
+        /* PHOTO CONTAINER - BUTANGANAN SA IMONG PICTURE */
+        .photo-container {
+            width: 300px;
+            height: 350px;
+            margin: 30px auto;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            border: 3px solid #ff4d94;
+            box-shadow: 0 0 30px rgba(255, 77, 148, 0.5),
+                        0 0 60px rgba(255, 77, 148, 0.3);
+            animation: photoBotngig 3s infinite alternate ease-in-out;
+            transition: transform 0.3s ease;
+        }
+
+        /* BOTNGIG ANIMATION SA PHOTO (SAME SA LETTERS) */
+        @keyframes photoBotngig {
+            0%, 100% { 
+                transform: scale(1) rotate(-1deg); 
+                box-shadow: 0 0 30px rgba(255, 77, 148, 0.5),
+                            0 0 60px rgba(255, 77, 148, 0.3);
+            }
+            25% { 
+                transform: scale(1.02) rotate(1deg); 
+                box-shadow: 0 0 35px rgba(255, 105, 180, 0.6),
+                            0 0 70px rgba(255, 105, 180, 0.4);
+            }
+            50% { 
+                transform: scale(1.04) rotate(-0.5deg); 
+                box-shadow: 0 0 40px rgba(255, 20, 147, 0.7),
+                            0 0 80px rgba(255, 20, 147, 0.5);
+            }
+            75% { 
+                transform: scale(1.02) rotate(0.5deg); 
+                box-shadow: 0 0 35px rgba(255, 105, 180, 0.6),
+                            0 0 70px rgba(255, 105, 180, 0.4);
+            }
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #ff1493, #ff69b4, #ffb6c1);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 1.2rem;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .photo-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+        }
+
+        .photo-instruction {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* INSTRUCTIONS PARA SA IMONG PICTURE */
+        .instructions {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 15px;
+            background: rgba(255, 20, 147, 0.1);
+            border-radius: 15px;
+            border: 1px dashed rgba(255, 105, 180, 0.5);
+            font-size: 0.9rem;
+            color: #ffccdc;
+            animation: fadeIn 1.5s ease-out 1s both;
+        }
+
+        /* Heart decorations */
+        .hearts-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .heart {
+            position: absolute;
+            color: #ff4d94;
+            font-size: 1.5rem;
+            opacity: 0;
+            animation: floatUp 8s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg) scale(1);
+                opacity: 0;
+            }
+        }
+
+        /* Bouquet Container */
+        .bouquet-container {
+            width: 350px;
+            height: 400px;
+            margin: 30px auto;
+            position: relative;
+            animation: fadeIn 2.5s ease-out;
+        }
+
+        .vase {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 100px;
+            background: linear-gradient(to right, #9d4edd, #7b2cbf);
+            border-radius: 10px 10px 30px 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+            z-index: 2;
+        }
+
+        .vase:before {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: 10px;
+            right: 10px;
+            height: 15px;
+            background: linear-gradient(to right, #c77dff, #9d4edd);
+            border-radius: 50%;
+        }
+
+        .flowers {
+            position: absolute;
+            bottom: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 320px;
+            height: 300px;
+            z-index: 1;
+        }
+
+        .flower {
+            position: absolute;
+            animation: flowerSway 4s infinite ease-in-out;
+        }
+
+        @keyframes flowerSway {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-5px) rotate(2deg); }
+        }
+
+        /* Flower styles */
+        .rose { left: 20%; bottom: 0; }
+        .tulip { left: 40%; bottom: 10px; animation-delay: 0.5s; }
+        .lily { left: 60%; bottom: 5px; animation-delay: 1s; }
+        .sunflower { left: 25%; bottom: 30px; animation-delay: 1.5s; }
+        .daisy { left: 55%; bottom: 25px; animation-delay: 2s; }
+
+        .stem {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 5px;
+            height: 150px;
+            background: linear-gradient(to top, #2d6a4f, #52b788);
+            border-radius: 2px;
+        }
+
+        .leaf {
+            position: absolute;
+            width: 20px;
+            height: 15px;
+            background-color: #2d6a4f;
+            border-radius: 50% 0 50% 0;
+            transform: rotate(45deg);
+        }
+
+        /* Rose */
+        .rose-head {
+            position: absolute;
+            bottom: 150px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+        }
+
+        .rose-petal {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: linear-gradient(to bottom, #ff0066, #ff3399);
+            border-radius: 50% 50% 50% 0;
+            animation: roseBloom 6s infinite;
+        }
+
+        .rose-petal-1 { transform: rotate(0deg); }
+        .rose-petal-2 { transform: rotate(120deg); animation-delay: 0.2s; }
+        .rose-petal-3 { transform: rotate(240deg); animation-delay: 0.4s; }
+
+        @keyframes roseBloom {
+            0%, 100% { transform: scale(1) rotate(var(--rot)); }
+            50% { transform: scale(1.1) rotate(var(--rot)); }
+        }
+
+        /* Message section */
+        .message {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: rgba(255, 20, 147, 0.1);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 105, 180, 0.3);
+            box-shadow: 0 0 30px rgba(255, 20, 147, 0.2);
+            animation: fadeIn 2.5s ease-out 1s both;
+            backdrop-filter: blur(5px);
+        }
+
+        .message h2 {
+            font-size: 2.2rem;
+            color: #ff4d94;
+            margin-bottom: 20px;
+            font-family: 'Lucida Handwriting', cursive;
+        }
+
+        .message p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            color: #ffccdc;
+        }
+
+        .signature {
+            text-align: right;
+            font-size: 1.5rem;
+            color: #ff66b2;
+            margin-top: 20px;
+            font-family: 'Brush Script MT', cursive;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 40px;
+            padding: 20px;
+            color: #ff99cc;
+            font-size: 1rem;
+        }
+
+        .footer i {
+            color: #ff4d94;
+            margin: 0 5px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .greeting {
+                font-size: 2.5rem;
+            }
+            
+            .name {
+                font-size: 2rem;
+            }
+            
+            .photo-container {
+                width: 250px;
+                height: 300px;
+            }
+            
+            .bouquet-container {
+                width: 300px;
+                height: 350px;
+            }
+            
+            .flowers {
+                width: 280px;
+            }
+            
+            .message h2 {
+                font-size: 1.8rem;
+            }
+            
+            .message p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .greeting {
+                font-size: 2rem;
+            }
+            
+            .name {
+                font-size: 1.6rem;
+            }
+            
+            .photo-container {
+                width: 200px;
+                height: 250px;
+            }
+            
+            .bouquet-container {
+                width: 250px;
+                height: 300px;
+            }
+            
+            .flowers {
+                width: 230px;
+            }
+            
+            .flower {
+                transform: scale(0.8);
+            }
+            
+            .instructions {
+                font-size: 0.8rem;
+                padding: 10px;
+            }
+        }
+        /* 1. SCROLL ANIMATIONS */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 2. NAVIGATION ANIMATIONS */
+.nav-menu a {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease !important;
+}
+
+/* Underline animation on hover */
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #ff4d94, #ff0066);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.nav-menu a:hover::after {
+    width: 80%;
+}
+
+.nav-menu a.active::after {
+    width: 100%;
+    background: linear-gradient(90deg, #ff0066, #ff4d94);
+    animation: navPulse 2s infinite;
+}
+
+@keyframes navPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* Active navigation button */
+.nav-menu a.active {
+    background: linear-gradient(135deg, #ff4d94, #ff0066) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 20px rgba(255, 77, 148, 0.4) !important;
+}
+
+/* 3. TEXT ANIMATIONS */
+/* Apply these classes to your HTML elements */
+.animate-text {
+    animation: fadeInUp 1s ease-out;
+}
+
+.animate-delay-1 {
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.animate-delay-2 {
+    animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.animate-delay-3 {
+    animation: fadeInUp 1s ease-out 0.9s both;
+}
+
+.animate-left {
+    animation: fadeInLeft 1s ease-out;
+}
+
+.animate-right {
+    animation: fadeInRight 1s ease-out;
+}
+
+/* 4. PHOTO & GALLERY ANIMATIONS */
+.photo-container {
+    animation: photoFloat 4s ease-in-out infinite !important;
+}
+
+@keyframes photoFloat {
+    0%, 100% { 
+        transform: translateY(0) rotate(-1deg) scale(1); 
+    }
+    50% { 
+        transform: translateY(-15px) rotate(1deg) scale(1.02); 
+    }
+}
+
+.photo-item {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.photo-item:hover {
+    transform: translateY(-10px) scale(1.05) !important;
+    box-shadow: 0 20px 40px rgba(255, 77, 148, 0.4) !important;
+    z-index: 10;
+}
+
+.photo-caption {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease !important;
+}
+
+.photo-item:hover .photo-caption {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* 5. CLICK ANIMATIONS */
+.click-pulse {
+    animation: pulse 0.4s ease;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(0.95); }
+    100% { transform: scale(1); }
+}
+
+.heart-burst {
+    position: fixed;
+    font-size: 24px;
+    pointer-events: none;
+    z-index: 1000;
+    animation: heartExplode 1s ease-out forwards;
+}
+
+@keyframes heartExplode {
+    0% {
+        transform: translate(-50%, -50%) scale(0) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.2) rotate(180deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--x, 0), var(--y, 0)) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* 6. MESSAGE BOX ANIMATIONS */
+.message {
+    animation: messageGlow 3s infinite alternate !important;
+}
+
+@keyframes messageGlow {
+    0% { 
+        box-shadow: 0 0 30px rgba(255, 20, 147, 0.2),
+                    0 0 60px rgba(255, 20, 147, 0.1);
+    }
+    100% { 
+        box-shadow: 0 0 50px rgba(255, 20, 147, 0.4),
+                    0 0 100px rgba(255, 20, 147, 0.2);
+    }
+}
+
+/* 7. SMOOTH SCROLLING */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+/* 8. SPARKLE EFFECT */
+.sparkle {
+    position: absolute;
+    font-size: 16px;
+    animation: sparkleTwinkle 1s ease-out forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes sparkleTwinkle {
+    0% { 
+        transform: scale(0) rotate(0deg); 
+        opacity: 1; 
+    }
+    100% { 
+        transform: scale(1) rotate(180deg); 
+        opacity: 0; 
+    }
+}
+
+/* 9. FLOATING ANIMATIONS */
+.float-slow {
+    animation: float 6s ease-in-out infinite;
+}
+
+.float-medium {
+    animation: float 4s ease-in-out infinite;
+}
+
+.float-fast {
+    animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* 10. SCROLL-TRIGGERED ANIMATIONS */
+.scroll-fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 11. SPECIAL VALENTINE EFFECTS */
+.valentine-glow {
+    animation: textGlow 2s infinite alternate;
+}
+
+@keyframes textGlow {
+    0% { 
+        text-shadow: 0 0 10px rgba(255, 77, 148, 0.5),
+                     0 0 20px rgba(255, 77, 148, 0.3);
+    }
+    100% { 
+        text-shadow: 0 0 20px rgba(255, 77, 148, 0.8),
+                     0 0 40px rgba(255, 77, 148, 0.5),
+                     0 0 60px rgba(255, 77, 148, 0.3);
+    }
+}
+
+/* 12. BUTTON ANIMATIONS */
+.valentine-btn {
+    background: linear-gradient(135deg, #ff4d94, #ff0066) !important;
+    border: none !important;
+    color: white !important;
+    padding: 12px 24px !important;
+    border-radius: 50px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.valentine-btn:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 25px rgba(255, 77, 148, 0.4) !important;
+}
+
+.valentine-btn:active {
+    transform: translateY(0) !important;
+}
+
+/* 13. RESPONSIVE ADJUSTMENTS */
+@media (max-width: 768px) {
+    .nav-menu a::after {
+        height: 2px;
+    }
+    
+    .photo-item:hover {
+        transform: translateY(-5px) scale(1.03) !important;
+    }
+    
+    .photo-container {
+        animation: photoFloat 6s ease-in-out infinite !important;
+    }
+}
+
+/* 14. LOADING ANIMATIONS */
+.load-in {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.load-in-delay {
+    animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+
+/* 15. SECTION ENTRANCE */
+.section-entrance {
+    animation: sectionEntrance 1s ease-out;
+}
+
+@keyframes sectionEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 16. FLOWER ENHANCEMENTS */
+.flower {
+    animation: flowerSway 4s infinite ease-in-out !important;
+}
+
+@keyframes flowerSway {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+/* 17. HEARTBEAT EFFECT */
+.heartbeat {
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* 18. RAINBOW TEXT ANIMATION */
+.rainbow-text {
+    background: linear-gradient(
+        to right,
+        #ff0000,
+        #ff8000,
+        #ffff00,
+        #80ff00,
+        #00ff80,
+        #00ffff,
+        #0080ff,
+        #8000ff,
+        #ff00ff
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow 3s linear infinite;
+    background-size: 400% 100%;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+/* 1. RESPONSIVE VIEWPORT SETTINGS */
+@media screen and (max-width: 768px) {
+    
+    /* Reset body for mobile */
+    body {
+        display: block; /* Remove flex display */
+        overflow-x: hidden;
+        min-height: auto;
+        padding: 0;
+        margin: 0;
+        width: 100vw;
+        position: relative;
+    }
+    
+    /* Fix container for mobile */
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        margin: 0;
+        overflow-x: hidden;
+    }
+    
+    /* 2. NAVIGATION MOBILE OPTIMIZATION */
+    nav {
+        padding: 10px;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        backdrop-filter: blur(10px);
+        background: rgba(207, 91, 159, 0.95) !important;
+    }
+    
+    .nav-container {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 10px;
+        max-width: 100%;
+    }
+    
+    .logo {
+        font-size: 1.1rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 120px;
+    }
+    
+    .nav-menu {
+        gap: 8px;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .nav-menu a {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+        border-radius: 6px;
+    }
+    
+    /* 3. HEADER OPTIMIZATION */
+    .header {
+        margin: 80px 0 30px 0; /* Account for fixed nav */
+        padding: 0 10px;
+    }
+    
+    .greeting {
+        font-size: 2rem !important;
+        line-height: 1.2;
+        margin-bottom: 10px;
+        word-wrap: break-word;
+        text-align: center;
+        padding: 0 10px;
+        animation: botngig 3s infinite alternate ease-in-out; /* Slower on mobile */
+    }
+    
+    .name {
+        font-size: 1.6rem !important;
+        line-height: 1.3;
+        margin-bottom: 15px;
+        text-align: center;
+        padding: 0 10px;
+        word-wrap: break-word;
+    }
+    
+    /* 4. PHOTO CONTAINER MOBILE */
+    .photo-container {
+        width: 250px;
+        height: 300px;
+        margin: 20px auto;
+        animation: photoBotngig 4s infinite alternate ease-in-out; /* Slower */
+    }
+    
+    .photo-placeholder {
+        padding: 15px;
+    }
+    
+    .photo-placeholder i {
+        font-size: 3rem;
+        margin-bottom: 15px;
+    }
+    
+    .photo-placeholder img {
+        width: 200px !important;
+        height: 200px !important;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    
+    /* 5. MESSAGE SECTION MOBILE */
+    .message {
+        padding: 20px 15px !important;
+        margin: 20px 10px !important;
+        max-width: 100%;
+        backdrop-filter: blur(5px);
+        animation: none !important; /* Remove heavy animations */
+        transform: none !important;
+        transition: none !important;
+    }
+    
+    .message h2 {
+        font-size: 1.8rem !important;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+    
+    .message p {
+        font-size: 1rem !important;
+        line-height: 1.6;
+        margin-bottom: 12px;
+        text-align: justify;
+    }
+    
+    /* 6. SECTIONS OPTIMIZATION */
+    section {
+        padding: 80px 15px 30px 15px !important; /* Top padding for fixed nav */
+        min-height: auto !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+    }
+    
+    section h2 {
+        font-size: 1.8rem !important;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    
+    /* 7. GALLERY MOBILE OPTIMIZATION */
+    .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 10px;
+    }
+    
+    .photo-item {
+        width: 100%;
+        margin: 0;
+        animation: none; /* Remove complex animations */
+        transition: transform 0.3s ease;
+    }
+    
+    .photo-item:active {
+        transform: scale(0.98);
+    }
+    
+    .photo-placeholder {
+        height: 120px;
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+    
+    .photo-caption {
+        font-size: 0.8rem;
+        padding: 8px;
+        opacity: 0.9;
+        transform: none;
+    }
+    
+    /* 8. ANIMATION OPTIMIZATION FOR MOBILE */
+    /* Reduce animation intensity for better performance */
+    .star {
+        animation: twinkle 4s infinite; /* Slower stars */
+    }
+    
+    .heart {
+        animation: floatUp 10s linear infinite; /* Slower hearts */
+        font-size: 1.2rem !important; /* Smaller hearts */
+    }
+    
+    /* Reduce number of animated elements */
+    .stars .star:nth-child(n+50) {
+        display: none; /* Hide excess stars */
+    }
+    
+    .hearts-container .heart:nth-child(n+15) {
+        display: none; /* Hide excess hearts */
+    }
+    
+    /* 9. TAP TARGETS (Finger-friendly) */
+    a, button, .photo-container, .photo-item {
+        min-height: 44px; /* Minimum touch target size */
+        min-width: 44px;
+    }
+    
+    .nav-menu a {
+        padding: 12px 15px; /* Larger touch area */
+    }
+    
+    /* 10. TYPOGRAPHY OPTIMIZATION */
+    p, li, span {
+        font-size: 1rem;
+        line-height: 1.6;
+        letter-spacing: 0.2px;
+    }
+    
+    h1, h2, h3 {
+        line-height: 1.3;
+        margin-bottom: 1rem;
+    }
+    
+    /* 11. SCROLL OPTIMIZATION */
+    html {
+        -webkit-overflow-scrolling: touch; /* Smooth iOS scrolling */
+        scroll-behavior: smooth;
+    }
+    
+    /* 12. IMAGE OPTIMIZATION */
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+    
+    /* 13. FORM ELEMENTS */
+    input, textarea, select {
+        font-size: 16px !important; /* Prevents iOS zoom on focus */
+    }
+    
+    /* 14. HIDE UNNECESSARY ELEMENTS ON MOBILE */
+    .flower-divider,
+    .instructions,
+    .photo-instruction {
+        display: none;
+    }
+    
+    /* 15. FIX Z-INDEX ISSUES */
+    .hearts-container,
+    .stars {
+        z-index: 1;
+    }
+    
+    .container {
+        z-index: 2;
+        position: relative;
+    }
+}
+
+/* ========== SMALL PHONES (iPhone SE, etc) ========== */
+@media screen and (max-width: 375px) {
+    .greeting {
+        font-size: 1.8rem !important;
+    }
+    
+    .name {
+        font-size: 1.4rem !important;
+    }
+    
+    .photo-container {
+        width: 220px;
+        height: 260px;
+    }
+    
+    .photo-placeholder img {
+        width: 180px !important;
+        height: 180px !important;
+    }
+    
+    .photo-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    
+    .nav-menu {
+        gap: 5px;
+    }
+    
+    .nav-menu a {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .message {
+        padding: 15px 10px !important;
+    }
+    
+    .message h2 {
+        font-size: 1.6rem !important;
+    }
+    
+    .message p {
+        font-size: 0.95rem !important;
+    }
+}
+
+/* ========== LANDSCAPE MODE ========== */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .header {
+        margin-top: 60px;
+    }
+    
+    .photo-container {
+        width: 200px;
+        height: 240px;
+        margin: 10px auto;
+    }
+    
+    .photo-placeholder img {
+        width: 160px !important;
+        height: 160px !important;
+    }
+    
+    section {
+        padding: 60px 15px 20px 15px !important;
+        min-height: auto !important;
+    }
+    
+    .nav-menu {
+        gap: 5px;
+    }
+    
+    .nav-menu a {
+        padding: 5px 8px;
+        font-size: 0.8rem;
+    }
+}
+
+/* ========== PERFORMANCE OPTIMIZATIONS ========== */
+/* Reduce animations for low-power devices */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High-density screens (Retina) */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .photo-placeholder img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* ========== TOUCH DEVICE SPECIFIC ========== */
+@media (hover: none) and (pointer: coarse) {
+    /* Disable hover effects on touch devices */
+    .photo-item:hover {
+        transform: none !important;
+        box-shadow: none !important;
+    }
+    
+    .nav-menu a:hover {
+        background-color: transparent !important;
+        transform: none !important;
+    }
+    
+    /* Show active state on touch */
+    .photo-item:active {
+        transform: scale(0.98) !important;
+        background-color: rgba(255, 77, 148, 0.1) !important;
+    }
+    
+    .nav-menu a:active {
+        background-color: rgba(255, 77, 148, 0.3) !important;
+        transform: scale(0.95) !important;
+    }
+    
+    /* Improve scrolling */
+    .container {
+        -webkit-overflow-scrolling: touch;
+        overflow-y: auto;
+    }
+}
+
+/* ========== SAFARI/IOS SPECIFIC FIXES ========== */
+@supports (-webkit-touch-callout: none) {
+    /* Safari specific styles */
+    body {
+        -webkit-font-smoothing: antialiased;
+    }
+    
+    .container {
+        min-height: -webkit-fill-available;
+    }
+    
+    /* Fix sticky hover on iOS */
+    .touch-hover:active {
+        opacity: 0.7;
+    }
+}
+
+/* ========== LOADING OPTIMIZATION ========== */
+/* Show loading state */
+.loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loading-screen.hidden {
+    display: none;
+}
+/* 2. BASE PARAGRAPH STYLES */
+p {
+    font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 1.8rem;
+    text-align: justify;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    position: relative;
+    padding: 0 5px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: paragraphEntrance 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Staggered entrance animation */
+p:nth-child(1) { animation-delay: 0.2s; }
+p:nth-child(2) { animation-delay: 0.4s; }
+p:nth-child(3) { animation-delay: 0.6s; }
+p:nth-child(4) { animation-delay: 0.8s; }
+p:nth-child(5) { animation-delay: 1s; }
+
+@keyframes paragraphEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(30px) rotateX(20deg);
+        filter: blur(5px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+        filter: blur(0);
+    }
+}
+
+/* 3. SPECIAL FIRST PARAGRAPH */
+p:first-of-type {
+    font-size: 1.5rem;
+    line-height: 1.9;
+    color: #fff;
+    font-weight: 500;
+    padding-left: 20px;
+    border-left: 3px solid #ff4d94;
+    background: linear-gradient(90deg, rgba(255, 77, 148, 0.1), transparent);
+    margin-top: 0;
+}
+
+/* First letter special styling */
+p:first-of-type::first-letter {
+    font-size: 3.5rem;
+    color: #ff4d94;
+    font-weight: 700;
+    float: left;
+    line-height: 1;
+    margin-right: 10px;
+    margin-top: 5px;
+    text-shadow: 
+        0 2px 4px rgba(255, 77, 148, 0.3),
+        0 4px 8px rgba(255, 77, 148, 0.2);
+    animation: firstLetterFloat 3s infinite ease-in-out;
+}
+
+@keyframes firstLetterFloat {
+    0%, 100% { 
+        transform: translateY(0) rotate(0deg); 
+    }
+    50% { 
+        transform: translateY(-5px) rotate(2deg); 
+    }
+}
+
+/* 4. QUOTE/CALL-OUT PARAGRAPHS */
+p em, p i {
+    font-style: italic;
+    color: #ffccdc;
+    font-weight: 500;
+    position: relative;
+    display: inline-block;
+    padding: 0 5px;
+}
+
+p em::before, p i::before {
+    content: '❝';
+    position: absolute;
+    left: -15px;
+    color: #ff4d94;
+    opacity: 0.7;
+    animation: quoteMark 2s infinite alternate;
+}
+
+p em::after, p i::after {
+    content: '❞';
+    position: absolute;
+    right: -15px;
+    color: #ff4d94;
+    opacity: 0.7;
+    animation: quoteMark 2s infinite alternate 0.5s;
+}
+
+@keyframes quoteMark {
+    0%, 100% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.2); opacity: 1; }
+}
+
+/* 5. HOVER EFFECTS */
+p:hover {
+    transform: translateX(5px);
+    background: linear-gradient(90deg, rgba(255, 77, 148, 0.08), transparent);
+    border-radius: 5px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+p:hover::before {
+    content: '♥';
+    position: absolute;
+    left: -25px;
+    color: #ff4d94;
+    font-size: 1.2rem;
+    animation: heartBeat 1s infinite;
+}
+
+@keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* 6. IMPORTANT TEXT HIGHLIGHTS */
+p strong {
+    color: #ff66b2;
+    font-weight: 600;
+    position: relative;
+    padding: 0 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+p strong:hover {
+    color: #ff4d94;
+    text-shadow: 0 0 10px rgba(255, 77, 148, 0.5);
+}
+
+p strong::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff4d94, transparent);
+    transition: width 0.3s ease;
+}
+
+p strong:hover::after {
+    width: 100%;
+}
+
+/* 7. DATE/TIME STYLING */
+p small {
+    font-family: 'Merriweather', serif;
+    font-size: 0.9rem;
+    color: rgba(255, 204, 220, 0.8);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: block;
+    margin-top: 5px;
+    padding-left: 20px;
+    position: relative;
+    animation: dateReveal 1s ease-out 1.2s forwards;
+    opacity: 0;
+}
+
+@keyframes dateReveal {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+p small::before {
+    content: '📅';
+    position: absolute;
+    left: 0;
+    opacity: 0.7;
+    animation: calendarFloat 4s infinite ease-in-out;
+}
+
+@keyframes calendarFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+}
+
+/* 8. LINE-BY-LINE REVEAL (Typewriter Effect) */
+p.typewriter {
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0 auto;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: #ff4d94; }
+}
+
+/* 9. GRADIENT TEXT EFFECT */
+p.gradient-text {
+    background: linear-gradient(45deg, #ff4d94, #ff66b2, #ff8fd1, #ff66b2, #ff4d94);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: gradientShift 5s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 10. GLOWING TEXT EFFECT */
+p.glow {
+    text-shadow: 
+        0 0 5px rgba(255, 77, 148, 0.5),
+        0 0 10px rgba(255, 77, 148, 0.3),
+        0 0 15px rgba(255, 77, 148, 0.2);
+    animation: glowPulse 3s infinite alternate;
+}
+
+@keyframes glowPulse {
+    0% {
+        text-shadow: 
+            0 0 5px rgba(255, 77, 148, 0.5),
+            0 0 10px rgba(255, 77, 148, 0.3);
+    }
+    100% {
+        text-shadow: 
+            0 0 10px rgba(255, 77, 148, 0.7),
+            0 0 20px rgba(255, 77, 148, 0.5),
+            0 0 30px rgba(255, 77, 148, 0.3);
+    }
+}
+
+/* 11. FLOATING PARAGRAPHS */
+p.float {
+    animation: floatUpDown 4s infinite ease-in-out;
+}
+
+@keyframes floatUpDown {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* 12. REVEAL ON SCROLL */
+p.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+p.scroll-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 13. RESPONSIVE ADJUSTMENTS */
+@media (max-width: 768px) {
+    p {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        margin-bottom: 1.5rem;
+        padding: 0 10px;
+        text-align: left;
+    }
+    
+    p:first-of-type {
+        font-size: 1.2rem;
+        padding-left: 15px;
+    }
+    
+    p:first-of-type::first-letter {
+        font-size: 2.5rem;
+        margin-right: 8px;
+    }
+    
+    p small {
+        font-size: 0.8rem;
+        padding-left: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    p {
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 1.2rem;
+    }
+    
+    p:first-of-type {
+        font-size: 1.1rem;
+    }
+    
+    p:first-of-type::first-letter {
+        font-size: 2rem;
+    }
+}
+
+/* 14. SPECIAL PARAGRAPH CLASSES */
+/* Love message */
+p.love-message {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: #ff66b2;
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px dashed rgba(255, 102, 178, 0.5);
+    border-radius: 15px;
+    background: rgba(255, 77, 148, 0.05);
+    max-width: 600px;
+    animation: loveMessageGlow 4s infinite alternate;
+}
+
+@keyframes loveMessageGlow {
+    0% {
+        box-shadow: 0 0 20px rgba(255, 77, 148, 0.2);
+        transform: rotate(-0.5deg);
+    }
+    100% {
+        box-shadow: 0 0 40px rgba(255, 77, 148, 0.4);
+        transform: rotate(0.5deg);
+    }
+}
+
+/* Signature */
+p.signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: #ff4d94;
+    text-align: right;
+    margin-top: 40px;
+    padding-right: 50px;
+    position: relative;
+    animation: signatureFloat 3s infinite ease-in-out;
+}
+
+@keyframes signatureFloat {
+    0%, 100% { 
+        transform: translateX(0) rotate(0deg); 
+    }
+    25% { 
+        transform: translateX(5px) rotate(1deg); 
+    }
+    75% { 
+        transform: translateX(-5px) rotate(-1deg); 
+    }
+}
+
+p.signature::after {
+    content: '💝';
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    animation: heartSpin 2s infinite;
+}
+
+@keyframes heartSpin {
+    0% { transform: translateY(-50%) rotate(0deg); }
+    100% { transform: translateY(-50%) rotate(360deg); }
+}
+
+/* 15. BACKGROUND DECORATIONS */
+p {
+    position: relative;
+    z-index: 1;
+}
+
+p::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 10% 20%, rgba(255, 77, 148, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 90% 80%, rgba(255, 102, 178, 0.02) 0%, transparent 50%);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+p:hover::before {
+    opacity: 1;
+}   
+/* ========== BIG & TALL PHOTO GRID ========== */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 80px 50px;
+    max-width: 1800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* ========== TALL & WIDE PHOTO ITEM ========== */
+.photo-item {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background: rgba(20, 20, 40, 0.3);
+    cursor: pointer;
+    transform-style: preserve-3d;
+    perspective: 1500px;
+    will-change: transform;
+    box-shadow: 
+        0 15px 40px rgba(0, 0, 0, 0.4),
+        0 0 0 2px rgba(255, 255, 255, 0.1);
+}
+
+/* Photo Image */
+.photo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+    filter: brightness(0.95) contrast(1.05);
+    transform: scale(1);
+}
+
+/* ========== ZOOM ENTRANCE ANIMATION ========== */
+.photo-item {
+    opacity: 0;
+    transform: scale(0.7) rotate(-5deg);
+    animation: zoomEntrance 1s cubic-bezier(0.175, 0.885, 0.32, 1.1) forwards;
+}
+
+@keyframes zoomEntrance {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+    70% {
+        transform: scale(1.05) rotate(2deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+/* Staggered entrance */
+.photo-item:nth-child(1) { animation-delay: 0.1s; }
+.photo-item:nth-child(2) { animation-delay: 0.2s; }
+.photo-item:nth-child(3) { animation-delay: 0.3s; }
+
+/* ========== ZOOM IN/OUT HOVER EFFECT ========== */
+.photo-item:hover {
+    transform: scale(1.08);
+    box-shadow: 
+        0 25px 60px rgba(0, 0, 0, 0.6),
+        0 0 0 4px rgba(255, 77, 148, 0.3),
+        0 0 80px rgba(255, 77, 148, 0.25);
+    z-index: 100;
+}
+
+.photo-item:hover .photo-image {
+    transform: scale(1.15);
+    filter: brightness(1.1) contrast(1.1) saturate(1.2);
+}
+
+/* Continuous Zoom In/Out Animation */
+.photo-item:hover {
+    animation: gentleZoom 3s ease-in-out infinite;
+}
+
+@keyframes gentleZoom {
+    0%, 100% { 
+        transform: scale(1.08); 
+    }
+    50% { 
+        transform: scale(1.12); 
+    }
+}
+
+/* ========== FLOWER ZOOM ANIMATION ========== */
+.photo-flower {
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    font-size: 3.5rem;
+    opacity: 0;
+    transform: scale(0) rotate(0deg);
+    transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 3;
+    filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.5));
+    text-shadow: 
+        0 0 20px rgba(255, 255, 255, 0.6),
+        0 0 40px rgba(255, 77, 148, 0.4);
+}
+
+.photo-item:hover .photo-flower {
+    opacity: 1;
+    transform: scale(1) rotate(360deg);
+    animation: flowerZoom 2.5s ease-in-out infinite;
+}
+
+@keyframes flowerZoom {
+    0%, 100% { 
+        transform: scale(1) rotate(0deg); 
+    }
+    25% { 
+        transform: scale(1.3) rotate(90deg); 
+    }
+    50% { 
+        transform: scale(1.2) rotate(180deg); 
+    }
+    75% { 
+        transform: scale(1.25) rotate(270deg); 
+    }
+}
+
+/* ========== GLOWING BORDER EFFECT ========== */
+.photo-item::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border-radius: 28px;
+    background: linear-gradient(45deg, 
+        #ff4d94 0%, 
+        #ff8fd1 25%, 
+        #a78bfa 50%, 
+        #ff8fd1 75%, 
+        #ff4d94 100%);
+    background-size: 300% 300%;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    animation: borderFlow 4s linear infinite;
+}
+
+@keyframes borderFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.photo-item:hover::before {
+    opacity: 0.8;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (min-width: 2000px) {
+    .photo-grid {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 2200px;
+        gap: 50px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 1300px;
+        gap: 35px;
+        padding: 60px 40px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 1000px;
+        gap: 30px;
+        padding: 50px 30px;
+    }
+    
+    .photo-item {
+        height: 400px;
+    }
+    
+    .photo-flower {
+        font-size: 2.8rem;
+        top: 25px;
+        right: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+        max-width: 700px;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+    
+    .photo-item {
+        height: 450px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .photo-flower {
+        font-size: 3.2rem;
+        top: 30px;
+        right: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .photo-grid {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+    
+    .photo-item {
+        height: 380px;
+        border-radius: 20px;
+    }
+    
+    .photo-flower {
+        font-size: 2.5rem;
+        top: 25px;
+        right: 25px;
+    }
+}
+
+/* ========== SHINE EFFECT ========== */
+.photo-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -150%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: left 1.2s ease;
+    pointer-events: none;
+}
+
+.photo-item:hover::after {
+    left: 200%;
+}
+
+/* ========== PULSE EFFECT ON CLICK ========== */
+.photo-item:active {
+    animation: zoomPulse 0.4s ease;
+}
+
+@keyframes zoomPulse {
+    0%, 100% { 
+        transform: scale(1.08); 
+    }
+    50% { 
+        transform: scale(0.95); 
+    }
+}
+
+/* ========== GRID INTERACTION ========== */
+.photo-grid:hover .photo-item:not(:hover) {
+    transform: scale(0.92);
+    opacity: 0.6;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* ========== PULSING GLOW EFFECT ========== */
+@keyframes pulseGlow {
+    0%, 100% {
+        box-shadow: 
+            0 25px 60px rgba(0, 0, 0, 0.6),
+            0 0 0 4px rgba(255, 77, 148, 0.3),
+            0 0 80px rgba(255, 77, 148, 0.25);
+    }
+    50% {
+        box-shadow: 
+            0 25px 60px rgba(0, 0, 0, 0.6),
+            0 0 0 4px rgba(255, 77, 148, 0.4),
+            0 0 100px rgba(255, 77, 148, 0.35);
+    }
+}
+
+.photo-item:hover {
+    animation: 
+        gentleZoom 3s ease-in-out infinite,
+        pulseGlow 2s ease-in-out infinite;
+}
